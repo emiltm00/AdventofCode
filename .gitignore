@@ -1,5 +1,7 @@
-/.idea
 *.iml
 /out
 /.idea
-*.txt
+input.txt
+data.txt
+test.txt
+inputs/
